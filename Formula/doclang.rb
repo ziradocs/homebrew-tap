@@ -5,21 +5,21 @@
 class Doclang < Formula
   desc "DocLang compiler and AST toolkit"
   homepage "https://go.ziradocs.com"
-  version "2.64.1"
+  version "2.64.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.1/doclang_2.64.1_darwin_amd64.tar.gz"
-      sha256 "d2f829837fef52be936d1d6d8571ee8419eb92fdfb4f6a3b8ea6cfe9ad084683"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.2/doclang_2.64.2_darwin_amd64.tar.gz"
+      sha256 "7df2612608a72fe8cc7028feab444c0088ae6779bb8e64d75f3b4fd0c5dfbd0c"
 
       define_method(:install) do
         bin.install "doclang"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.1/doclang_2.64.1_darwin_arm64.tar.gz"
-      sha256 "751af8eda424e835aac4ac92182be4f551a25ba5da8f48e09e6a385aaffc9d65"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.2/doclang_2.64.2_darwin_arm64.tar.gz"
+      sha256 "ac10184fb907eeaae836412bc0ba48a06877821dd6ce711121a6e46b47b1dba7"
 
       define_method(:install) do
         bin.install "doclang"
@@ -29,15 +29,15 @@ class Doclang < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.1/doclang_2.64.1_linux_amd64.tar.gz"
-      sha256 "ac81840d84468eff4b322f090b2014217b085d1a3c0daf59f49e3c9450baf8cf"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.2/doclang_2.64.2_linux_amd64.tar.gz"
+      sha256 "d8f371deb2268bfb03b28e182c9ca7aa75ba0a720ff9647f106adb8e73fa3a77"
       define_method(:install) do
         bin.install "doclang"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.1/doclang_2.64.1_linux_arm64.tar.gz"
-      sha256 "a2fed3cd554a157cb5deda6d69579478aa6a5458280ee2b86fcac7b6ed7058f9"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.64.2/doclang_2.64.2_linux_arm64.tar.gz"
+      sha256 "b4111b19b1498ada595de5537a981f88e652add330eb0520c002ae8fdeef1fd1"
       define_method(:install) do
         bin.install "doclang"
       end
