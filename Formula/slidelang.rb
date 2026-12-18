@@ -5,21 +5,21 @@
 class Slidelang < Formula
   desc "SlideLang compiler and AST toolkit"
   homepage "https://go.ziradocs.com"
-  version "2.72.0"
+  version "2.73.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.72.0/slidelang_2.72.0_darwin_amd64.tar.gz"
-      sha256 "ea99e948e23ee2b10b8cdb86a0ed541100b05597827fb8be16891bae6eec5638"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.73.0/slidelang_2.73.0_darwin_amd64.tar.gz"
+      sha256 "1ac27b9be5f1ae45f130649619a908f597f5f8b7bb6553981a99720bb89a9f6a"
 
       define_method(:install) do
         bin.install "slidelang"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.72.0/slidelang_2.72.0_darwin_arm64.tar.gz"
-      sha256 "68370d98c5a969d8dd1021c56e63d7e56f1a003e097229ea0abccc2f275ba954"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.73.0/slidelang_2.73.0_darwin_arm64.tar.gz"
+      sha256 "3faf8f942d68b13fe27d8b632f9c556925198e1f06b5e9e47145f0ecdeef47b9"
 
       define_method(:install) do
         bin.install "slidelang"
@@ -29,15 +29,15 @@ class Slidelang < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.72.0/slidelang_2.72.0_linux_amd64.tar.gz"
-      sha256 "9ffd6feeff4c428b720d4670107d45963474a4a15de4ef3b69a8d2282a16afd9"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.73.0/slidelang_2.73.0_linux_amd64.tar.gz"
+      sha256 "f1c4b1b6928d44d0ba7656283f035d589bf33b1146d89380a5fd938bd8ad3183"
       define_method(:install) do
         bin.install "slidelang"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ziradocs/toolchain/releases/download/v2.72.0/slidelang_2.72.0_linux_arm64.tar.gz"
-      sha256 "c59533aec64c7aba9886246b866d0880506f5975c723d0adc382b5eb7386323b"
+      url "https://github.com/ziradocs/toolchain/releases/download/v2.73.0/slidelang_2.73.0_linux_arm64.tar.gz"
+      sha256 "025c77a2a5d6df1c74e8033162a0baf855a13718ba90ca55833e07ce7fcae722"
       define_method(:install) do
         bin.install "slidelang"
       end
